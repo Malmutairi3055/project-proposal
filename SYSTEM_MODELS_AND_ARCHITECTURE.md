@@ -79,4 +79,4 @@ Sign In (FR-01) and permission and input validation (FR-08) apply to all three w
 - [Assignment 2: Sprint 1 Plan](SPRINT_1_PLAN.md)
 - SWE301 Assignment 3 instructions, version 1.1.
 
-ChatGPT was used to draft the diagrams, explanations and workflow coverage table based on the previous assignments. The team must review the models, confirm the design assumptions and understand the diagrams before submission, following the course AI policy.
+AI was used to assist with the initial drafts. The team reviewed and modified the final diagrams.
