@@ -23,3 +23,7 @@ https://github.com/users/Malmutairi3055/projects/1
 
 **Project Issues:**  
 https://github.com/Malmutairi3055/project-proposal/issues
+
+## Assignment 3 – System Models and Software Architecture
+
+[View System Models and Software Architecture](./SYSTEM_MODELS_AND_ARCHITECTURE.md)
